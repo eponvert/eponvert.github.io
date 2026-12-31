@@ -18,4 +18,4 @@ formerly lived in Montréal, Québec. Salut!
 
 ## Elsewhere
 
-* <a href="https://mastodon.social/@eponvert" rel="me">@eponvert@mastodon.social</a>
+Find me as `eponvert` in most places, at least where I have an account.
